@@ -31,7 +31,7 @@ skills.append("FastAPI")
 
 print(skills)
 print(type(skills))
-
+# Dictionary
 developer = {
     "name": "Gobi",
     "experience": 11,
