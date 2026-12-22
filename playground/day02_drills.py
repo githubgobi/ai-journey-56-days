@@ -111,3 +111,15 @@ print(squares)
 #boolean
 print(bool(0))  # False
 print(bool(1))  # True
+
+tasks = [
+    {"title": "Read docs", "done": False, "id": 1},
+    {"title": "Buy milk", "done": True, "id": 2},
+    {"title": "Call mom", "done": False, "id": 3}
+]
+
+for task in tasks:
+    for key, value in task.items():
+        if isinstance(value, bool):
+            value = "Done" if value else "Not Done"
+        print(f"{key}: {value}")
